@@ -1,7 +1,7 @@
 title: Ronnie Bailey
 description: "Monthly writing and plain-language guides on cybersecurity and personal data, by Ronnie Bailey."
-url: "https://ronnie-cloudblog.github.io"
-baseurl: "/main"
+url: "https://ronnie.cloud"
+baseurl: ""
 timezone: America/New_York
 
 permalink: /:year/:month/:day/:title:output_ext
