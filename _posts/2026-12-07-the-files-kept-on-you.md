@@ -6,21 +6,19 @@ summary: "I've run searches that find every file holding a Social Security numbe
 
 Most people learn how exposed they are from a breach notice. They change a password and move on.
 
-That notice covers one company. What it lost, your name, birth date, address and Social Security number, is what every other company uses to identify you. It also opens files you never asked anyone to keep, and those files decide whether you're approved for a loan, an apartment, a job or a phone line.
+That notice ...covers one company. What it lost: your name, birth date, address, phone number, and Social Security number, is what every other company uses to identify you. It also opens files you may not recall giving others permission to store and those files are the ones that usually decide whether you're approved for a loan, an apartment, a job, a car, or a phone line.
 
-No notice doesn't mean you were missed. In 2024 a background check company called National Public Data was hacked, and by its own count the stolen records held [272 million unique Social Security numbers](https://news.trendmicro.com/2024/08/15/national-public-data-breach/). Most people in its files never dealt with it. The Identity Theft Resource Center counted a [record 3,322 data compromises](https://www.idtheftcenter.org/post/2025-annual-data-breach-report/) in 2025, and about 70 percent of recent notices [don't say how the breach happened](https://www.govtech.com/security/2025-data-breach-report-more-compromises-less-transparency). Breaches aside, a federal study found [one in five people](https://www.ftc.gov/node/46243) had an error on at least one credit report.
+No notice doesn't mean you weren't compromised. In 2024 a background check company called National Public Data was hacked and by its own count, the stolen records held [272 million unique Social Security numbers](https://news.trendmicro.com/2024/08/15/national-public-data-breach/). Most people in its files never dealt with it. The Identity Theft Resource Center counted a [record 3,322 data compromises](https://www.idtheftcenter.org/post/2025-annual-data-breach-report/) in 2025 and about 70 percent of recent notices [don't say how the breach happened](https://www.govtech.com/security/2025-data-breach-report-more-compromises-less-transparency). Breaches aside, a federal study found [one in five people](https://www.ftc.gov/node/46243) had an error on at least one credit report.
 
-If a breach notice brought you here, skip to [Where to start](#where-to-start).
+## My background
 
-## Where I'm coming from
-
-I've spent fifteen years in identity and access management: deciding who can reach sensitive data, proving who did, and cutting off access when it should end. I've done that work inside LexisNexis, one of the companies below, and for the U.S. Secret Service, the agency that investigates financial crimes and identity fraud. My work today centers on classifying and governing personal data, including Microsoft Purview searches that find every email, file and chat holding a Social Security number across an organization in minutes.
+I've spent fifteen years in cybersecurity and over time specializing in identity and access management: deciding who can reach sensitive data, proving who did, documenting the process, and cutting off access when it should end. I've done that work inside LexisNexis, one of the companies below, and for the U.S. Secret Service, the agency that investigates financial crimes and identity fraud. My work today centers on classifying and governing personal data, including the use of tools like Microsoft Purview searches that find every email, file and chat holding a Social Security number across an organization in minutes, Palantir, CrowdStrike, and more.
 
 In a well-run company, that number sits behind access reviews, approval workflows and audit logs, and anyone who opens it has a reason on record. The files below hold the same number and are sold to lenders, landlords, insurers, employers and, through people-search sites, nearly anyone.
 
 ## The files
 
-Everyone knows the three credit bureaus. Most adults are also in several of these, and most of the companies must give you a [free copy every 12 months](https://www.consumerfinance.gov/blog/you-have-a-right-to-see-specialty-consumer-reports-too/). The Consumer Financial Protection Bureau keeps a [list of them](https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/companies-list/) with instructions for each.
+Everyone knows the three credit bureaus. Most adults are also in several of these and most of the companies must give you a [free copy every 12 months](https://www.consumerfinance.gov/blog/you-have-a-right-to-see-specialty-consumer-reports-too/). The Consumer Financial Protection Bureau keeps a [list of them](https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/companies-list/) with instructions for each.
 
 - **The Work Number:** run by Equifax. Your employer, job title, dates of employment, [salary history and pay frequency](https://theworknumber.com/how-it-works), sent by more than 4.8 million employers into [more than 863 million records](https://theworknumber.com/solutions/industries/pre-employment-verification). Read by lenders, landlords, background screeners, hiring companies and government agencies, and a version for state agencies shows [your hours worked and each pay period](https://hr.psu.edu/employment-verification/faqs). You [can't opt out](https://employees.theworknumber.com/faq). **Freeze:** yes, by form, processed within three days. See the [Work Number guide]({{ '/your-reports/work-number/' | relative_url }}).
 - **ChexSystems:** bank accounts closed against your will, unpaid overdrafts and fees, bounced checks, suspected fraud and recent applications, turned into a score [from 100 to 899](https://www.bankrate.com/banking/what-is-chexsystems). Read by banks and credit unions before they open an account. **Freeze:** yes, [free](https://www.experian.com/blogs/ask-experian/what-is-chexsystems/). See the [ChexSystems guide]({{ '/your-reports/chexsystems/' | relative_url }}).
@@ -32,17 +30,17 @@ Everyone knows the three credit bureaus. Most adults are also in several of thes
 
 ## The questions that prove you're you
 
-Many banks, agencies and tax services confirm your identity with a quiz: which of these addresses have you lived at, which of these lenders holds your car loan. The answers come from the files above. LexisNexis advertises questions built by [combining billions of public records with credit header data](https://risk.lexisnexis.com/-/media/files/product%20pages/brochure/lnrs-instantid-qa-enhancements_br-nxr-15622-00-0822-en-us.pdf), the identifying details at the top of a credit file.
+Many agencies confirm your identity with a quiz: which of these addresses have you lived at, your phone number, your middle name, first address, which of these lenders holds your car loan. The answers come from the files above. LexisNexis advertises questions built by [combining billions of public records with credit header data](https://risk.lexisnexis.com/-/media/files/product%20pages/brochure/lnrs-instantid-qa-enhancements_br-nxr-15622-00-0822-en-us.pdf), the identifying details at the top of a credit file.
 
-So the data a breach exposes is the same data the quiz is built from. In 2015 criminals used taxpayer information [stolen elsewhere](https://www.irs.gov/newsroom/irs-statement-on-get-transcript) to pass the IRS's online identity check, which included Equifax questions about [previous addresses and loan amounts](https://krebsonsecurity.com/2016/02/irs-390k-more-victims-of-irs-gov-weakness/). They pulled tax records on an estimated [724,000 accounts](https://www.tigta.gov/articles/press-releases/improvements-are-needed-strengthen-irss-electronic-authentication-process), and investigators found many answers could be located with [ordinary online search tools](https://www.nextgov.com/cybersecurity/2016/02/ig-700000-taxpayer-accounts-could-be-compromised/221362/). Federal identity guidance has said since 2017 that these questions are [never sufficient on their own](https://www.nist.gov/itl/tig/projects/special-publication-800-63).
+So the data a breach exposes is the same data the quiz is built from. In 2015 criminals used taxpayer information [stolen elsewhere](https://www.irs.gov/newsroom/irs-statement-on-get-transcript) to pass the IRS's online identity check, which included Equifax questions about [previous addresses and loan amounts](https://krebsonsecurity.com/2016/02/irs-390k-more-victims-of-irs-gov-weakness/). They pulled tax records on an estimated [724,000 accounts](https://www.tigta.gov/articles/press-releases/improvements-are-needed-strengthen-irss-electronic-authentication-process) and investigators found many answers could be located with [ordinary online search tools](https://www.nextgov.com/cybersecurity/2016/02/ig-700000-taxpayer-accounts-could-be-compromised/221362/). Federal identity guidance has said since 2017 that these questions are [never sufficient on their own](https://www.nist.gov/itl/tig/projects/special-publication-800-63).
 
 A quiz like that tells you only that someone knows your history, which a buyer of these files does. Wherever a bank or agency offers a passkey, an authenticator app or an identity PIN instead, take it.
 
-## Read your files like an access review
+## Read your files!
 
-Inside a company, an access review asks who reached sensitive data and whether they had a reason. You can run the same review on yourself. When you request your file, federal law requires every consumer reporting company to [name everyone who pulled it](https://www.law.cornell.edu/uscode/text/15/1681g) in the past year, or the past two years for employment checks. Your credit reports list these as inquiries, and The Work Number lists every verifier from the [past 24 months](https://employees.theworknumber.com/faq).
+Along my line of work, inside a company, a access review asks who reached sensitive data and whether they had a reason. You can run the same review on yourself. When you request your file, federal law requires every consumer reporting company to [name everyone who pulled it](https://www.law.cornell.edu/uscode/text/15/1681g) in the past year, or the past two years for employment checks. Your credit reports list these as inquiries and The Work Number lists every verifier from the [past 24 months](https://employees.theworknumber.com/faq).
 
-Read that list the way an auditor would. A lender you never contacted, an employer you never applied to or a landlord in a city you've never lived in means someone used your identity, or someone pulled your file without a reason. People-search sites keep no list you can see, because they usually claim the law doesn't apply to them.
+Read that list the way an auditor would. A lender you never contacted, an employer you never applied to, a bank charge you never swiped for, or a landlord in a city you've never lived in means someone used your identity, or someone pulled your file without a reason. People-search sites keep no list you can see because they usually claim the law doesn't apply to them.
 
 Two other records show whether someone is working under your number. Your Social Security earnings record lists the wages employers report each year; [review it](https://www.ssa.gov/faqs/en/questions/KA-02238.html) in your my Social Security account and [request corrections online](https://www.ssa.gov/faqs/en/questions/KA-10123.html). Your IRS wage and income transcript lists every W-2 and 1099 [reported under your number](https://www.irs.gov/taxtopics/tc159). A W-2 from a company you never worked for is a warning sign.
 
@@ -52,10 +50,10 @@ When someone applies for credit in your name, the lender gets a code saying the 
 
 What most people miss is who gets through anyway. [Federal law](https://www.law.cornell.edu/uscode/text/15/1681c-1) lets all of these see a frozen report:
 
-- your existing creditors, and collectors working for them
+- your existing creditors and collectors working for them
 - government agencies with a court order, warrant or subpoena, plus child support offices and tax collectors
 - insurers deciding whether to cover you and what to charge
-- employment, tenant and background screening
+- employment, tenant, and background screening
 - companies sending prescreened credit and insurance offers
 - identity checks that don't grant credit
 - a monitoring service you signed up for
@@ -64,9 +62,7 @@ A freeze is built to stop new credit. The checks that decide whether you get hir
 
 A freeze at the three big bureaus also leaves [Innovis](https://www.innovis.com/personal/securityFreeze), a fourth bureau most people have never heard of, plus The Work Number, ChexSystems, LexisNexis and NCTUE open. In 2018 a fraud investigator [traced phone accounts](https://krebsonsecurity.com/2018/05/another-credit-freeze-target-nctue-com/) opened in the names of people with all three bureaus frozen back to NCTUE. Freezes can fail outright, too: in 2023 the CFPB ordered TransUnion to pay [$8 million](https://nclc.org/ftc-and-cfpb-take-action-against-faulty-tenant-screening-reports/) for misleading tens of thousands of people about freeze delays, some lasting years. After you freeze anything, log back in and confirm it took.
 
-## When the file is wrong
-
-Errors don't come with a phone call. You find out at a counter, or not at all.
+## Potential mistakes
 
 In 2011 a car dealer told Sergio Ramirez his name was on a terrorist list. TransUnion had flagged everyone whose first and last name matched a Treasury list of terrorists and drug traffickers, more than 8,000 people. In 2021 the [Supreme Court](https://supreme.justia.com/cases/federal/us/594/20-297/) ruled that only the 1,853 whose reports had gone out to a business could sue for damages. In 2022 an Equifax coding error sent lenders [wrong credit scores](https://www.consumerfinance.gov/about-us/newsroom/cfpb-orders-equifax-to-pay-15-million-for-improper-investigations-of-credit-reporting-errors/) for hundreds of thousands of people, and this August the company agreed to pay [$100 million](https://ajc.com/news/2026/08/atlantas-equifax-to-pay-100m-after-miscalculating-credit-scores/) to settle the class action.
 
