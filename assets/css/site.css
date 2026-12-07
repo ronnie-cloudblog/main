@@ -23,6 +23,8 @@ body {
 
 a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--ink); }
+.prose a { text-decoration-color: #E0A526; text-decoration-thickness: 1.5px; }
+.prose a:hover { color: #E0A526; }
 
 .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
 
@@ -87,7 +89,6 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
 .photo img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
 .photo figcaption { font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 8px; }
 .photo:not(.wide) { max-width: 460px; }
-.prose > p > a[href^="http"]:only-child { font-family: var(--sans); font-size: 15px; }
 
 .bio { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 24px; font-size: 17px; color: var(--muted); }
 .bio p { margin: 0; }
