@@ -195,7 +195,7 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
 .bandname { font-size: clamp(34px, 5.6vw, 50px); }
 .nav { white-space: nowrap; font-size: clamp(13px, 0.4vw + 10px, 15px); column-gap: clamp(18px, 2.4vw, 30px); }
 @media (max-width: 900px) and (min-width: 601px) {
-  .nav { font-size: clamp(12px, 0.25vw + 10.5px, 13px); max-width: calc(100vw - 315px); }
+  .nav { font-size: clamp(12px, 0.25vw + 10.5px, 13px); max-width: calc(100vw - 335px); }
   .bar { max-width: calc(100vw - 260px); }
 }
 @media (max-width: 600px) {
