@@ -31,7 +31,7 @@ What you can do:
 
 - Ask your council member whether local police use it. Many departments have never said.
 - If someone in your family is arrested on an identification you know is wrong, have the lawyer ask in writing whether face recognition was used.
-- At a store, a venue or an airport gate you can usually decline a face scan and show ID.
+- At a store, a venue, or an airport gate you can usually decline a face scan and show ID.
 
 ## Sources
 {: .sources-head}

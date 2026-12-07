@@ -14,11 +14,11 @@ From a security seat, none of this is hard. A list like that can be assembled fr
 
 It was not the first time. In 2020 two operatives sent [85,000 robocalls](https://www.salon.com/2023/03/18/expert-misinformation-targeting-black-is-rising-and-ai-could-make-it-more-sophisticated) into Black neighborhoods in five states warning against voting by mail. A federal judge called it a calculated plot to deter Black voters. A Senate investigation found Russian operatives in 2016 targeted Black Americans more than any other group. In January 2024 voters in New Hampshire got a robocall in a cloned voice of the president telling them to stay home, and the FCC then [banned AI voices](https://facingsouth.org/2024/05/ai-disinformation-poses-new-risks-southern-voters) in robocalls.
 
-The 2024 texts were crude. The next ones do not have to be. A voice can be cloned from a short recording. A message can look like it came from your county, your pastor or your cousin. The midterms are in November, and I expect something.
+The 2024 texts were crude. The next ones do not have to be. A voice can be cloned from a short recording. A message can look like it came from your county, your pastor, or your cousin. The midterms are in November, and I expect something.
 
 What to do:
 
-- Any text, call or post about when, where or whether to vote is unverified until your local election office confirms it. Go to the office's own website or call.
+- Any text, call, or post about when, where, or whether to vote is unverified until your local election office confirms it. Go to the office's own website or call.
 - Do not reply to a threatening or strange text. Forward it to 7726, the carriers' spam line, and report it at FBI.gov/tips.
 - A voice proves nothing anymore. If a recording of a candidate or an official says something surprising, check the news before you pass it on.
 - Do not repost a false message to warn people about it. Sharing it spreads it. Report it and leave it there.
@@ -26,7 +26,7 @@ What to do:
 
 The carriers could do more. They can cap how many numbers one account texts in an hour and block reported messages across networks faster than they did in 2024. States can limit who buys the voter file and what buyers may do with it.
 
-In the meantime every church, chapter and neighborhood group should name one person as the checker. When a message about voting starts moving through the group chat, that person calls the registrar and posts the answer.
+In the meantime every church, chapter, and neighborhood group should name one person as the checker. When a message about voting starts moving through the group chat, that person calls the registrar and posts the answer.
 
 ## Sources
 {: .sources-head}

@@ -1,7 +1,7 @@
 ---
 title: "Different Prices for Different People"
 date: 2026-10-19
-summary: "Stores, travel sites and test prep companies have all been caught charging different people different prices for the same thing. The FTC now says doing it without telling you likely breaks the law."
+summary: "Stores, travel sites, and test prep companies have all been caught charging different people different prices for the same thing. The FTC now says doing it without telling you likely breaks the law."
 ---
 
 In 2012 the Wall Street Journal checked the price of one Swingline stapler on Staples.com from every ZIP code in the country. Some shoppers saw \$14.29. Others saw [\$15.79](https://consumerist.com/2012/12/28/staples-com-others-charge-you-different-prices-based-on-where-you-live). The deciding factor was mostly how far the ZIP code sat from a competitor's store. The effect was that the discounts landed in areas with [higher average incomes](https://bgr.com/general/online-shopping-discounts-data-targeting-discrimination-265931) and the higher prices landed in poorer ones. The same investigation found Orbitz [steering Mac users](https://retailwire.com/discussion/variable-online-pricing-gaining-more-attention/) toward pricier hotels.
@@ -12,7 +12,7 @@ Neither company asked anyone's race. Neither had to.
 
 That was a decade ago, when the inputs were a ZIP code and the kind of computer you used. The inputs now are much richer. In January 2025 the FTC published early findings from its study of the companies that build pricing tools for retailers. Staff found retailers setting individual prices using a person's location and demographics, [down to mouse movements](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer) on a page.
 
-The loyalty program is the main feed. CVS, Walgreens, Target, Amazon, airlines and nearly every grocery chain run one. Every scan files a purchase under a name, an address and a phone number, for years. Add data bought from brokers and a model can estimate what a household earns, how often it shops and how closely it watches prices. The discount you see in the app can be matched to that estimate.
+The loyalty program is the main feed. CVS, Walgreens, Target, Amazon, airlines, and nearly every grocery chain run one. Every scan files a purchase under a name, an address, and a phone number, for years. Add data bought from brokers and a model can estimate what a household earns, how often it shops, and how closely it watches prices. The discount you see in the app can be matched to that estimate.
 
 My work is identity: tying a person to everything they do on a system. A loyalty number is an identity pointed at a customer, and an identity is the thing every other piece of data gets attached to. I have built enough access rules to know a field does not have to be named to be used. Race is not in these files. Income and ZIP code do the same work. In most American cities the neighborhood tells a model most of what a race field would.
 
@@ -24,7 +24,7 @@ Questions for any retailer with a loyalty program:
 
 1.  Do different members see different prices or discounts for the same item?
 2.  What data decides who sees what?
-3.  Is estimated income, ZIP code or neighborhood part of it?
+3.  Is estimated income, ZIP code, or neighborhood part of it?
 4.  Has anyone tested whether offers differ by neighborhood?
 5.  Who else receives member data?
 

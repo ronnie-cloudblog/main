@@ -10,7 +10,7 @@ A study published in [Nature](https://doi.org/10.1038/s41586-024-07856-5) in 202
 
 The models were more likely to put speakers of the dialect in [less prestigious jobs](https://news.uchicago.edu/story/ai-biased-against-speakers-african-american-english-study-finds). In made-up criminal cases they convicted them more often and were more likely to choose a death sentence. The stereotypes attached to the dialect were more negative than any recorded in studies of human attitudes, going back to surveys from the 1930s.
 
-Ask the same models directly about Black Americans and they answer with words like brilliant and passionate. The researchers tested models from OpenAI, Google and Meta, [GPT-4 included](https://hai.stanford.edu/news/covert-racism-ai-how-language-models-are-reinforcing-outdated-stereotypes). They found that as the models got less openly racist they got more covertly so.
+Ask the same models directly about Black Americans and they answer with words like brilliant and passionate. The researchers tested models from OpenAI, Google, and Meta, [GPT-4 included](https://hai.stanford.edu/news/covert-racism-ai-how-language-models-are-reinforcing-outdated-stereotypes). They found that as the models got less openly racist they got more covertly so.
 
 That result does not surprise me, and here is the mechanism. A model learns from enormous amounts of text written by people and picks up what that text associates with what. Developers then train it to behave when race comes up. That training keys on the mention of race. Dialect carries the same information about a speaker that a name or a photo would, and the filter is not looking for it. The test passed because the test was narrow.
 
@@ -24,7 +24,7 @@ I do not think anyone should have to change how they write or talk to get a fair
 
 What I would ask any employer or school using AI to evaluate writing or speech:
 
-1.  Does a model score applications, essays, interviews or calls?
+1.  Does a model score applications, essays, interviews, or calls?
 2.  Was it tested on the same content written in different dialects?
 3.  Does a person review a low score before it counts?
 
@@ -37,7 +37,7 @@ What you can do:
 ## Sources
 {: .sources-head}
 
-- [Hofmann, Kalluri, Jurafsky and King: AI generates covertly racist decisions about people based on their dialect, Nature, 2024](https://doi.org/10.1038/s41586-024-07856-5)
+- [Hofmann, Kalluri, Jurafsky, and King: AI generates covertly racist decisions about people based on their dialect, Nature, 2024](https://doi.org/10.1038/s41586-024-07856-5)
 - [Stanford HAI: Covert racism in AI](https://hai.stanford.edu/news/covert-racism-ai-how-language-models-are-reinforcing-outdated-stereotypes)
 - [University of Chicago: summary of the study](https://news.uchicago.edu/story/ai-biased-against-speakers-african-american-english-study-finds)
 - [Nature News and Views: commentary on the study](https://media.nature.com/original/magazine-assets/d41586-024-02527-x/d41586-024-02527-x.pdf)

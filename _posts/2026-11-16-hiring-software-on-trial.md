@@ -8,13 +8,13 @@ I started on a service desk. Most calls came from people a system had locked out
 
 Derek Mobley is a Black man over 40 who lives with anxiety and depression. He says he applied for [more than 100 jobs](https://www.lawyer-monthly.com/2026/09/workday-faces-class-bid-over-ai-hiring-bias-claims/) through employers that use Workday's hiring software and was turned down every time. Some rejections came within an hour, outside business hours. A federal court found that timing [supported the inference](https://clearinghouse.net/case/44074/) that the rejections were automatic.
 
-He sued in 2023, alleging the screening tools rely on biased training data and screen out applicants who are Black, over 40 or disabled. Workday denies it. The company says its technology [looks only at job qualifications](https://www.shrm.org/in/topics-tools/news/technology/workday-ai-lawsuit-wake-up-call-hr), that employers [keep full control](https://www.law360.com/employment-authority/articles/2492344/workday-can-t-knock-calif-law-claims-out-of-ai-bias-suit), and that [each one sets the tools up differently](https://www.mlex.com/mlex/articles/2548824).
+He sued in 2023, alleging the screening tools rely on biased training data and screen out applicants who are Black, over 40, or disabled. Workday denies it. The company says its technology [looks only at job qualifications](https://www.shrm.org/in/topics-tools/news/technology/workday-ai-lawsuit-wake-up-call-hr), that employers [keep full control](https://www.law360.com/employment-authority/articles/2492344/workday-can-t-knock-calif-law-claims-out-of-ai-bias-suit), and that [each one sets the tools up differently](https://www.mlex.com/mlex/articles/2548824).
 
 I believe that last part. Every access system I have worked on, at companies and at federal agencies, runs the same way. The vendor ships the engine. The customer picks the settings. Then the person who picked them moves on and the settings stay. Ask a year later why a rule exists and often nobody in the building can say. Hiring software has the same parts: a vendor's scoring model and an employer's choices about which answers knock an applicant out and what score moves a résumé forward.
 
 In my field a denial nobody can explain gets written up as a finding, and someone is assigned to fix it. Hiring tools are not held to that standard.
 
-The court record describes tools that [score, sort, rank and screen](https://www.mealeys.com/mealeys/mealeys-employment/articles/2342146/judge-certifies-collective-action-in-workday-ai-hiring-suit) applicants before a recruiter opens the file. In 2024 the judge held that a vendor doing that work can be treated as the employer's agent. In 2025 she let applicants over 40 proceed as a group.
+The court record describes tools that [score, sort, rank, and screen](https://www.mealeys.com/mealeys/mealeys-employment/articles/2342146/judge-certifies-collective-action-in-workday-ai-hiring-suit) applicants before a recruiter opens the file. In 2024 the judge held that a vendor doing that work can be treated as the employer's agent. In 2025 she let applicants over 40 proceed as a group.
 
 By Workday's own account in court, its software was used to reject [1.1 billion applications](https://www.proskauer.com/insights/get-pdf/28940) in the period at issue. One industry report says [more than 90% of companies](https://www.recruitingnewsnetwork.com/posts/workdays-ai-lawsuit-keeps-spotlight-on-ai-powered-recruiting-as-case-works-through-courts) now use AI somewhere in hiring. At that scale, one bad setting reaches every applicant at every employer that copies it.
 
@@ -24,13 +24,13 @@ Saying a person should review rejections is the easy part. Here is how I would s
 
 The person who can reverse a rejection should not be the person who configured the screen. In access work that is separation of duties: whoever wrote a rule doesn't get to grade it.
 
-That reviewer needs three things the applicant never sees: the rule or score that knocked the application out, the setting behind it and the date someone last approved that setting. If the system can't produce all three, the rejection shouldn't count as a decision.
+That reviewer needs three things the applicant never sees: the rule or score that knocked the application out, the setting behind it, and the date someone last approved that setting. If the system can't produce all three, the rejection shouldn't count as a decision.
 
-No one can review every rejection when a posting draws thousands of applicants, so I wouldn't try. I would pull a random sample each month, plus every rejection caused by a knockout question, and compare pass rates for applicants over 40, by race and by disability where applicants chose to report it. Auditors who test access controls work the same way. They don't check every account. They pull enough to see whether the rules still do what they were meant to do.
+No one can review every rejection when a posting draws thousands of applicants, so I wouldn't try. I would pull a random sample each month, plus every rejection caused by a knockout question, and compare pass rates for applicants over 40, by race, and by disability where applicants chose to report it. Auditors who test access controls work the same way. They don't check every account. They pull enough to see whether the rules still do what they were meant to do.
 
 Every knockout rule would also get a named owner and an expiration date. When the date comes, someone signs off again or the rule turns off. That one habit fixes the problem I described above: the rule nobody in the building can explain.
 
-On March 9 a judge will hear whether Black applicants, women, applicants over 40 and applicants with disabilities can [sue as classes](https://blogs.duanemorris.com/classactiondefense/?p=3273). No court has ruled on whether the software discriminated, and I don't know what anyone at Workday intended. I would ask what the results were and who checked.
+On March 9 a judge will hear whether Black applicants, women, applicants over 40, and applicants with disabilities can [sue as classes](https://blogs.duanemorris.com/classactiondefense/?p=3273). No court has ruled on whether the software discriminated, and I don't know what anyone at Workday intended. I would ask what the results were and who checked.
 
 If you are applying for work now:
 
@@ -38,9 +38,9 @@ If you are applying for work now:
 - Ask whether software screens applications and whether a person can review yours.
 - If you have a disability you can ask for an accommodation in the hiring process, including a different way to be assessed.
 - A discrimination charge goes to the EEOC and has a deadline: 180 days from the act, 300 in many states.
-- Anyone who asks for money, gift cards or a bank login before you start is running a scam.
+- Anyone who asks for money, gift cards, or a bank login before you start is running a scam.
 
-A church, a fraternity, a sorority or a job program can keep one shared log for its members. Pooled records show a pattern that one person's cannot.
+A church, a fraternity, a sorority, or a job program can keep one shared log for its members. Pooled records show a pattern that one person's cannot.
 
 ## Sources
 {: .sources-head}
