@@ -1,0 +1,36 @@
+title: Ronnie Bailey
+description: "Monthly writing and plain-language guides on cybersecurity and personal data, by Ronnie Bailey."
+url: "https://ronnie-cloudblog.github.io"
+baseurl: "/main"
+timezone: America/New_York
+
+permalink: /:year/:month/:day/:title:output_ext
+future: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  guides:
+    output: true
+    permalink: /your-reports/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: guides
+    values:
+      layout: guide
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

@@ -1,0 +1,7 @@
+---
+layout: default
+---
+{%- assign lead = site.posts.first -%}
+<section class="lead"><p class="meta">{{ lead.date | date: "%B %-d, %Y" }}</p><h1><a href="{{ lead.url | relative_url }}">{{ lead.title }}</a></h1>
+<p class="summary">{{ lead.summary }}</p><p><a class="more" href="{{ lead.url | relative_url }}">Read</a></p></section>
+<section class="entries"><h2>Earlier</h2>{% for post in site.posts offset: 1 %}<article class="entry"><p class="meta">{{ post.date | date: "%B %-d, %Y" }}</p><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3><p>{{ post.summary }}</p></article>{% endfor %}</section>
