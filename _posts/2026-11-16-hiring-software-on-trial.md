@@ -1,7 +1,7 @@
 ---
 title: "Why Hiring Software Is Being Challenged in Court"
 date: 2026-11-16
-summary: "A man applied for more than 100 jobs and was rejected every time, sometimes within the hour. I started my career answering calls from people locked out by systems that wouldn't say why. This is the same problem with higher stakes."
+summary: "A man applied for more than 100 jobs and was rejected every time, sometimes within the hour. I started my career answering calls from people locked out by systems that wouldn't say why."
 ---
 
 I started on a service desk. Most calls came from people a system had locked out without telling them why. I could usually find the reason in a minute, because the systems I supported kept one. I have thought about those calls while reading *Mobley v. Workday*.
@@ -10,13 +10,13 @@ Derek Mobley is a Black man over 40 who lives with anxiety and depression. He sa
 
 He sued in 2023, alleging the screening tools rely on biased training data and screen out applicants who are Black, over 40 or disabled. Workday denies it. The company says its technology [looks only at job qualifications](https://www.shrm.org/in/topics-tools/news/technology/workday-ai-lawsuit-wake-up-call-hr), that employers [keep full control](https://www.law360.com/employment-authority/articles/2492344/workday-can-t-knock-calif-law-claims-out-of-ai-bias-suit), and that [each one sets the tools up differently](https://www.mlex.com/mlex/articles/2548824).
 
-I believe that last part, and it should worry people more than it reassures them. Every access system I have worked on, at companies and at federal agencies, runs the same way. The vendor ships the engine. The customer picks the settings. Then the person who picked them moves on and the settings stay. Ask a year later why a rule exists and often nobody in the building can say. Hiring software has the same parts: a vendor's scoring model and an employer's choices about which answers knock an applicant out and what score moves a résumé forward.
+I believe that last part. Every access system I have worked on, at companies and at federal agencies, runs the same way. The vendor ships the engine. The customer picks the settings. Then the person who picked them moves on and the settings stay. Ask a year later why a rule exists and often nobody in the building can say. Hiring software has the same parts: a vendor's scoring model and an employer's choices about which answers knock an applicant out and what score moves a résumé forward.
 
-In my field a denial nobody can explain gets written up as a finding, and someone is assigned to fix it. Hiring tools are not held to that. I have yet to hear a good reason why.
+In my field a denial nobody can explain gets written up as a finding, and someone is assigned to fix it. Hiring tools are not held to that standard.
 
 The court record describes tools that [score, sort, rank and screen](https://www.mealeys.com/mealeys/mealeys-employment/articles/2342146/judge-certifies-collective-action-in-workday-ai-hiring-suit) applicants before a recruiter opens the file. In 2024 the judge held that a vendor doing that work can be treated as the employer's agent. In 2025 she let applicants over 40 proceed as a group.
 
-By Workday's own account in court, its software was used to reject [1.1 billion applications](https://www.proskauer.com/insights/get-pdf/28940) in the period at issue. One industry report says [more than 90% of companies](https://www.recruitingnewsnetwork.com/posts/workdays-ai-lawsuit-keeps-spotlight-on-ai-powered-recruiting-as-case-works-through-courts) now use AI somewhere in hiring. A recruiter with a bias hurts the applicants in front of him. A bad setting hurts everyone who applies anywhere that setting is copied.
+By Workday's own account in court, its software was used to reject [1.1 billion applications](https://www.proskauer.com/insights/get-pdf/28940) in the period at issue. One industry report says [more than 90% of companies](https://www.recruitingnewsnetwork.com/posts/workdays-ai-lawsuit-keeps-spotlight-on-ai-powered-recruiting-as-case-works-through-courts) now use AI somewhere in hiring. At that scale, one bad setting reaches every applicant at every employer that copies it.
 
 Few places require anyone to check. New York City requires a bias audit of [automated hiring tools](https://www.fmglaw.com/?p=42012). Colorado [dropped a similar duty](https://www.hunton.com/privacy-and-information-security-law/colorado-ai-act-amended-and-effective-date-delayed) in May, and Virginia's bill was [vetoed](https://www.davispolk.com/index%2Ephp/insights/client-update/virginia-governor-vetoes-ai-bill-targeting-algorithmic-discrimination) last year. That leaves the buyers. I have sat on the customer side of vendor meetings. Vendors answer the questions customers ask, and few customers ask to see audit results.
 
