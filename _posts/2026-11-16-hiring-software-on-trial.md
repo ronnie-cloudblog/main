@@ -1,10 +1,10 @@
 ---
 title: "Why Hiring Software Is Being Challenged in Court"
 date: 2026-11-16
-summary: "A man applied for more than 100 jobs and was rejected every time, sometimes within the hour. I started my career answering calls from people locked out by systems that wouldn't say why."
+summary: "A man applied for more than 100 jobs and was rejected every time, sometimes within the hour. I have spent years working with service desks that field calls from people locked out by systems that won't say why."
 ---
 
-I started on a service desk. Most calls came from people a system had locked out without telling them why. I could usually find the reason in a minute, because the systems I supported kept one. I have thought about those calls while reading *Mobley v. Workday*.
+I have worked closely with service desks for most of my career. Many of their calls come from people a system has locked out without telling them why. The reason can usually be found in a minute, because the systems I have overseen keep one. I have thought about those calls while reading *Mobley v. Workday*.
 
 Derek Mobley is a Black man over 40 who lives with anxiety and depression. He says he applied for [more than 100 jobs](https://www.lawyer-monthly.com/2026/09/workday-faces-class-bid-over-ai-hiring-bias-claims/) through employers that use Workday's hiring software and was turned down every time. Some rejections came within an hour, outside business hours. A federal court found that timing [supported the inference](https://clearinghouse.net/case/44074/) that the rejections were automatic.
 
