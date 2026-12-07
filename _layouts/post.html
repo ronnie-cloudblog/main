@@ -6,4 +6,4 @@ layout: default
 <div class="prose">
 {{ content }}
 </div>{% include bio.html %}
-<nav class="pager">{% if page.previous %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}{% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>{% endif %}</nav></article>
+<nav class="pager">{% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span class="pager-label">Previous</span>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}{% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span class="pager-label">Next</span>{{ page.next.title }}</a>{% endif %}</nav></article>

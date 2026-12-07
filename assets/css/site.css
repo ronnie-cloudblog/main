@@ -180,7 +180,7 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
 .section-card:hover { border-color: #E0A526; }
 .section-title { font-family: var(--sans); font-size: 22px; font-weight: 700; color: var(--ink); letter-spacing: -.01em; }
 .section-blurb { margin: 10px 0 18px; color: var(--body); font-size: 17px; line-height: 1.5; flex: 1; }
-.section-meta { font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #E0A526; }
+.section-meta { font-family: var(--sans); font-size: 15px; font-weight: 600; color: #E0A526; }
 .back { margin-top: 34px; font-family: var(--sans); font-size: 15px; }
 .back a { text-decoration: none; color: var(--muted); }
 .back a:hover { color: var(--ink); }
@@ -203,3 +203,9 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
   .nav { font-size: clamp(11px, 2.9vw, 12px); column-gap: clamp(10px, 3.4vw, 14px); letter-spacing: .07em; max-width: calc(100vw - 150px); }
   .bar { max-width: calc(100% - 90px); }
 }
+
+/* Pager: labeled links instead of arrows */
+.pager a { display: flex; flex-direction: column; gap: 4px; max-width: 48%; color: var(--ink); line-height: 1.35; }
+.pager a.next { margin-left: auto; text-align: right; }
+.pager .pager-label { font-size: 13px; color: var(--muted); }
+.pager a:hover .pager-label { color: var(--muted); }

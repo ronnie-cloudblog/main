@@ -2,4 +2,4 @@
 layout: default
 ---
 {%- assign group = site.guides | where: "section", page.section | sort: "order" -%}
-<header class="post-head"><p class="kicker"><a href="{{ '/your-reports/' | relative_url }}">Your Data</a></p><h1>{{ page.title }}</h1><p class="dek">{{ page.summary }}</p></header><section class="guide-list">{% for g in group %}<article class="guide-card"><p class="meta">{{ g.time }} &middot; {{ g.cost }}</p><h2><a href="{{ g.url | relative_url }}">{{ g.title }}</a></h2><p>{{ g.summary }}</p></article>{% endfor %}</section><p class="back"><a href="{{ '/your-reports/' | relative_url }}">&larr; Your Data</a></p>
+<header class="post-head"><p class="kicker"><a href="{{ '/your-reports/' | relative_url }}">Your Data</a></p><h1>{{ page.title }}</h1><p class="dek">{{ page.summary }}</p></header><section class="guide-list">{% for g in group %}<article class="guide-card"><p class="meta">{{ g.time }} &middot; {{ g.cost }}</p><h2><a href="{{ g.url | relative_url }}">{{ g.title }}</a></h2><p>{{ g.summary }}</p></article>{% endfor %}</section><p class="back"><a href="{{ '/your-reports/' | relative_url }}">Back to Your Data</a></p>

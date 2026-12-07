@@ -9,4 +9,4 @@ layout: default
 <dl class="facts"><dt>Time</dt><dd>{{ page.time }}</dd><dt>Cost</dt><dd>{{ page.cost }}</dd>{% if page.need %}<dt>You need</dt><dd><ul>{% for n in page.need %}<li>{{ n }}</li>{% endfor %}</ul></dd>{% endif %}</dl><div class="prose">
 {{ content }}
 </div>{% include bio.html %}
-<nav class="pager">{% if i > 0 %}{% assign p = i | minus: 1 %}{% assign prev = group[p] %}<a href="{{ prev.url | relative_url }}">&larr; {{ prev.title }}</a>{% else %}<span></span>{% endif %}{% if i < last %}{% assign n2 = i | plus: 1 %}{% assign next = group[n2] %}<a href="{{ next.url | relative_url }}">{{ next.title }} &rarr;</a>{% endif %}</nav></article>
+<nav class="pager">{% if i > 0 %}{% assign p = i | minus: 1 %}{% assign prev = group[p] %}<a class="prev" href="{{ prev.url | relative_url }}"><span class="pager-label">Previous</span>{{ prev.title }}</a>{% else %}<span></span>{% endif %}{% if i < last %}{% assign n2 = i | plus: 1 %}{% assign next = group[n2] %}<a class="next" href="{{ next.url | relative_url }}"><span class="pager-label">Next</span>{{ next.title }}</a>{% endif %}</nav></article>
