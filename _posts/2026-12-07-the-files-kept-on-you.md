@@ -6,7 +6,7 @@ summary: "I've run searches that find every file holding a Social Security numbe
 
 Most people learn how exposed they are from a breach notice. They change a password and move on.
 
-That notice ...covers one company. What it lost: your name, birth date, address, phone number, and Social Security number, is what every other company uses to identify you. It also opens files you may not recall giving others permission to store and those files are the ones that usually decide whether you're approved for a loan, an apartment, a job, a car, or a phone line.
+That notice covers one company. What it lost: your name, birth date, address, phone number, and Social Security number, is what every other company uses to identify you. It also opens files you may not recall giving others permission to store and those files are the ones that usually decide whether you're approved for a loan, an apartment, a job, a car, or a phone line.
 
 No notice doesn't mean you weren't compromised. In 2024 a background check company called National Public Data was hacked and by its own count, the stolen records held [272 million unique Social Security numbers](https://news.trendmicro.com/2024/08/15/national-public-data-breach/). Most people in its files never dealt with it. The Identity Theft Resource Center counted a [record 3,322 data compromises](https://www.idtheftcenter.org/post/2025-annual-data-breach-report/) in 2025 and about 70 percent of recent notices [don't say how the breach happened](https://www.govtech.com/security/2025-data-breach-report-more-compromises-less-transparency). Breaches aside, a federal study found [one in five people](https://www.ftc.gov/node/46243) had an error on at least one credit report.
 
