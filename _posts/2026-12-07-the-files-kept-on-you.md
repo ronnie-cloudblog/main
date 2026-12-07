@@ -12,7 +12,7 @@ No notice doesn't mean you weren't compromised. In 2024 a background check compa
 
 ## My background
 
-I've spent fifteen years in cybersecurity and over time specializing in identity and access management: deciding who can reach sensitive data, proving who did, documenting the process, and cutting off access when it should end. I've done that work inside LexisNexis, one of the companies below, and for the U.S. Secret Service, the agency that investigates financial crimes and identity fraud. My work today centers on classifying and governing personal data, including the use of tools like Microsoft Purview searches that find every email, file and chat holding a Social Security number across an organization in minutes, Palantir, CrowdStrike, and more.
+I've spent fifteen years in cybersecurity and over time specializing in identity and access management: deciding who can reach sensitive data, proving who did, documenting the process, and cutting off access when it should end. I've done that work inside LexisNexis, one of the companies below, and for the U.S. Secret Service, the agency that investigates financial crimes and identity fraud. My work today centers on classifying and governing personal data, including the use of tools like Microsoft Purview, whose searches find every email, file and chat holding a Social Security number across an organization in minutes.
 
 In a well-run company, that number sits behind access reviews, approval workflows and audit logs, and anyone who opens it has a reason on record. The files below hold the same number and are sold to lenders, landlords, insurers, employers and, through people-search sites, nearly anyone.
 
