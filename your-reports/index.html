@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Your Reports
+title: Your Data
 summary: "Information about you is kept and shared for different reasons. Some of it is required by law, some is public record, some is sold and some was stolen. Each section covers one kind on its own, with short guides in plain steps."
 permalink: /your-reports/
 ---
-<header class="post-head"><h1>Your Reports</h1><p class="dek">{{ page.summary }}</p><p class="note">Links in these guides go to sources. When a guide sends you to a site that will ask for your Social Security number or a bank login, type the address yourself.</p></header>
+<header class="post-head"><h1>Your Data</h1><p class="dek">{{ page.summary }}</p><p class="note">Links in these guides go to sources. When a guide sends you to a site that will ask for your Social Security number or a bank login, type the address yourself.</p></header>
 <section class="section-grid">
 {% assign sections = site.pages | where: "layout", "section" | sort: "order" %}
 {% for s in sections %}{% assign n = site.guides | where: "section", s.section | size %}<a class="section-card" href="{{ s.url | relative_url }}"><span class="section-title">{{ s.title }}</span><span class="section-blurb">{{ s.summary }}</span><span class="section-meta">{{ n }} guide{% if n != 1 %}s{% endif %} &rarr;</span></a>{% endfor %}

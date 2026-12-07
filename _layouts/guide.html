@@ -5,7 +5,7 @@ layout: default
 {%- assign group = site.guides | where: "section", page.section | sort: "order" -%}
 {%- assign last = group.size | minus: 1 -%}
 {%- for g in group %}{% if g.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor -%}
-<article class="post guide"><header class="post-head"><p class="kicker"><a href="{{ '/your-reports/' | relative_url }}">Your Reports</a> <span class="kicker-sep">/</span> <a href="{{ sec.url | relative_url }}">{{ sec.title }}</a></p><h1>{{ page.title }}</h1><p class="dek">{{ page.summary }}</p><p class="byline">By Ronnie Bailey &middot; Checked {{ page.checked | date: "%B %-d, %Y" }}</p></header>
+<article class="post guide"><header class="post-head"><p class="kicker"><a href="{{ '/your-reports/' | relative_url }}">Your Data</a> <span class="kicker-sep">/</span> <a href="{{ sec.url | relative_url }}">{{ sec.title }}</a></p><h1>{{ page.title }}</h1><p class="dek">{{ page.summary }}</p><p class="byline">By Ronnie Bailey &middot; Checked {{ page.checked | date: "%B %-d, %Y" }}</p></header>
 <dl class="facts"><dt>Time</dt><dd>{{ page.time }}</dd><dt>Cost</dt><dd>{{ page.cost }}</dd>{% if page.need %}<dt>You need</dt><dd><ul>{% for n in page.need %}<li>{{ n }}</li>{% endfor %}</ul></dd>{% endif %}</dl><div class="prose">
 {{ content }}
 </div>{% include bio.html %}
