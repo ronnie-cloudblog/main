@@ -216,8 +216,7 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
 .yr-section h2 a { text-decoration: none; }
 .yr-section h2 a:hover { text-decoration: underline; }
 .yr-section p { margin: 10px 0 14px; }
-.yr-section ul { margin: 0; padding-left: 0; list-style: none; }
-.yr-section li { position: relative; margin-bottom: .45em; padding-left: 1.55em; }
-.yr-section li::before { content: ""; position: absolute; left: 0; top: .34em; width: .72em; height: .86em; background: #E0A526; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2024%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M4%2010V7a6%206%200%200%201%2012%200v3h1.5A1.5%201.5%200%200%201%2019%2011.5v10a1.5%201.5%200%200%201-1.5%201.5h-15A1.5%201.5%200%200%201%201%2021.5v-10A1.5%201.5%200%200%201%202.5%2010H4zm3%200h6V7a3%203%200%200%200-6%200v3z%22/%3E%3C/svg%3E") no-repeat center / contain; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%2024%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M4%2010V7a6%206%200%200%201%2012%200v3h1.5A1.5%201.5%200%200%201%2019%2011.5v10a1.5%201.5%200%200%201-1.5%201.5h-15A1.5%201.5%200%200%201%201%2021.5v-10A1.5%201.5%200%200%201%202.5%2010H4zm3%200h6V7a3%203%200%200%200-6%200v3z%22/%3E%3C/svg%3E") no-repeat center / contain; }
+.yr-section ul { margin: 0; padding-left: 1.2em; }
+.yr-section li { margin-bottom: .45em; }
 .yr-section li a { text-decoration-color: #E0A526; text-decoration-thickness: 1.5px; }
 .yr-section li a:hover { color: #E0A526; }
