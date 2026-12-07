@@ -160,7 +160,7 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
 .guide-card h2 a { text-decoration: none; }
 .guide-card h2 a:hover { text-decoration: underline; }
 .guide-card p { margin: 10px 0 0; }
-.guide-card .meta { margin: 0 0 8px; color: #E0A526; letter-spacing: .04em; }
+.guide-card .meta { margin: 0 0 8px; }
 
 @media (max-width: 600px) {
   .nav { gap: 8px 14px; font-size: 12px; letter-spacing: .08em; }
@@ -209,3 +209,14 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
 .pager a.next { margin-left: auto; text-align: right; }
 .pager .pager-label { font-size: 13px; color: var(--muted); }
 .pager a:hover .pager-label { color: var(--muted); }
+
+/* Your Data index: plain list, no cards */
+.yr-section { border-top: 1px solid var(--rule); padding: 32px 0 30px; }
+.yr-section h2 { font-size: 26px; }
+.yr-section h2 a { text-decoration: none; }
+.yr-section h2 a:hover { text-decoration: underline; }
+.yr-section p { margin: 10px 0 14px; }
+.yr-section ul { margin: 0; padding-left: 1.2em; }
+.yr-section li { margin-bottom: .4em; }
+.yr-section li a { text-decoration-color: #E0A526; text-decoration-thickness: 1.5px; }
+.yr-section li a:hover { color: #E0A526; }

@@ -5,7 +5,7 @@ summary: "Information about you is kept and shared for different reasons. Some o
 permalink: /your-reports/
 ---
 <header class="post-head"><h1>Your Data</h1><p class="dek">{{ page.summary }}</p><p class="note">Links in these guides go to sources. When a guide sends you to a site that will ask for your Social Security number or a bank login, type the address yourself.</p></header>
-<section class="section-grid">
+<div class="yr-list">
 {% assign sections = site.pages | where: "layout", "section" | sort: "order" %}
-{% for s in sections %}{% assign n = site.guides | where: "section", s.section | size %}<a class="section-card" href="{{ s.url | relative_url }}"><span class="section-title">{{ s.title }}</span><span class="section-blurb">{{ s.summary }}</span><span class="section-meta">{{ n }} guide{% if n != 1 %}s{% endif %}</span></a>{% endfor %}
-</section>
+{% for s in sections %}{% assign group = site.guides | where: "section", s.section | sort: "order" %}<section class="yr-section"><h2><a href="{{ s.url | relative_url }}">{{ s.title }}</a></h2><p>{{ s.summary }}</p><ul>{% for g in group %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a></li>{% endfor %}</ul></section>{% endfor %}
+</div>
