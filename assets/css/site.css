@@ -38,6 +38,7 @@ a:hover { color: var(--ink); }
 @media (prefers-reduced-motion: no-preference) { .band .wm .bits circle { animation-name: wm-bits; animation-timing-function: linear; animation-iteration-count: infinite; } }
 @keyframes wm-bits { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } 65% { opacity: 1; } 100% { transform: translate(var(--dx), 6px); opacity: 0; } }
 .band-inner { position: relative; padding-top: 60px; padding-bottom: 54px; }
+.band--home .wm { width: 680px; height: 680px; right: -230px; }
 .eyebrow { font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); }
 .bar { width: 460px; max-width: 70%; height: 3px; background: linear-gradient(90deg, #E0A526 0%, #E0A526 35%, rgba(224,165,38,0) 100%); margin: 14px 0 18px; }
 .bandname { display: inline-block; font-family: var(--sans); font-size: 50px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--ink); line-height: 1; text-decoration: none; }
@@ -116,6 +117,7 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
   .eyebrow .loc { margin-top: 3px; }
   .nav { font-size: 13px; gap: 22px; }
   .band .wm { width: 300px; height: 300px; right: -110px; opacity: .13; }
+  .band--home .wm { width: 300px; height: 300px; right: -110px; top: -70px; transform: none; opacity: .09; }
   .prose ul.sources { columns: 1; }
 }
 
