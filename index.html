@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- assign lead = site.posts.first -%}
-<p class="intro">I write about the systems that decide who gets approved, priced, flagged, or turned away, drawing on fifteen years in cybersecurity and identity and access management. The guides under <a href="{{ '/your-reports/' | relative_url }}">Your Data</a> show how to check, correct, and freeze the records kept on you.</p>
+<p class="intro">I write about technology, security, and privacy and how they shape everyday life, drawing on fifteen years in cybersecurity and identity and access management. The guides under <a href="{{ '/your-reports/' | relative_url }}">Your Data</a> show how to check and protect the information kept on you.</p>
 <section class="lead"><p class="meta">{{ lead.date | date: "%B %-d, %Y" }}</p><h1><a href="{{ lead.url | relative_url }}">{{ lead.title }}</a></h1>
 <p class="summary">{{ lead.summary }}</p><p><a class="more" href="{{ lead.url | relative_url }}">Read</a></p></section>
 <section class="entries"><h2>Earlier</h2>{% for post in site.posts offset: 1 %}<article class="entry"><p class="meta">{{ post.date | date: "%B %-d, %Y" }}</p><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3><p>{{ post.summary }}</p></article>{% endfor %}</section>
