@@ -54,9 +54,7 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
 .start-strip { font-family: var(--sans); font-size: 15px; color: var(--muted); border-bottom: 1px solid var(--rule); padding: 16px 0; margin: 0; }
 .start-strip a { color: var(--ink); font-weight: 600; }
 .start-strip + .lead { padding-top: 40px; }
-.intro { font-family: var(--sans); font-size: 17px; line-height: 1.55; color: var(--body); border-bottom: 1px solid var(--rule); padding: 26px 0 24px; margin: 0; }
-.intro a { color: var(--ink); text-decoration-color: #E0A526; text-decoration-thickness: 1.5px; }
-.intro + .lead { padding-top: 40px; }
+.band-intro { font-family: var(--sans); font-size: 15px; line-height: 1.6; color: #AEB8C8; max-width: 560px; margin: 22px 0 0; padding-top: 18px; border-top: 1px solid rgba(244,241,234,.15); }
 .lead { padding: 56px 0 48px; }
 .lead h1 { font-size: 44px; }
 .lead h1 a, .entry h3 a { text-decoration: none; }
@@ -109,7 +107,7 @@ h1, h2, h3 { font-family: var(--sans); color: var(--ink); font-weight: 700; lett
   body { font-size: 18px; }
   .lead h1, .post-head h1 { font-size: 32px; }
   .summary { font-size: 19px; }
-  .intro { font-size: 16px; padding: 20px 0 18px; }
+  .band-intro { font-size: 14px; }
   .band-inner { padding-top: 40px; padding-bottom: 36px; }
   .bandname { font-size: 34px; }
   .eyebrow { font-size: 11px; }
