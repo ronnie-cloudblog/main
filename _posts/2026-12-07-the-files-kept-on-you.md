@@ -40,7 +40,7 @@ A quiz like that tells you only that someone knows your history, which a buyer o
 
 Along my line of work, inside a company, an access review asks who reached sensitive data and whether they had a reason. You can run the same review on yourself. When you request your file, federal law requires every consumer reporting company to [name everyone who pulled it](https://www.law.cornell.edu/uscode/text/15/1681g) in the past year, or the past two years for employment checks. Your credit reports list these as inquiries and The Work Number lists every verifier from the [past 24 months](https://employees.theworknumber.com/faq).
 
-Read that list the way an auditor would. A lender you never contacted, an employer you never applied to, or a landlord in a city you've never lived in means someone used your identity, or someone pulled your file without a reason. People-search sites keep no list you can see because they usually claim the law doesn't apply to them.
+Read that list the way an auditor would and run down every name you don't recognize. Some have an ordinary explanation: a car dealer sends one application to several lenders, and a lender can appear under its parent company's name. A lender, employer, or landlord you still can't connect to anything you did means someone may have used your identity or pulled your file without a valid reason. People-search sites keep no list you can see because they usually claim the law doesn't apply to them.
 
 Two other records show whether someone is working under your number. Your Social Security earnings record lists the wages employers report each year; [review it](https://www.ssa.gov/faqs/en/questions/KA-02238.html) in your my Social Security account and [request corrections online](https://www.ssa.gov/faqs/en/questions/KA-10123.html). Your IRS wage and income transcript lists every W-2 and 1099 [reported under your number](https://www.irs.gov/taxtopics/tc159). A W-2 from a company you never worked for is a warning sign.
 
@@ -79,6 +79,6 @@ Everything here is free. Go in order.
 5. **Claim your [Social Security]({{ '/your-reports/social-security/' | relative_url }}) and IRS accounts** before someone else does. Check your earnings record and wage transcript for jobs that aren't yours, and get an [IRS PIN]({{ '/your-reports/irs-ip-pin/' | relative_url }}).
 6. **See what the public sees** with [Search Yourself]({{ '/your-reports/search-yourself/' | relative_url }}), [Have I Been Pwned]({{ '/your-reports/have-i-been-pwned/' | relative_url }}), and [Where to Look for Your Data]({{ '/your-reports/where-to-look/' | relative_url }}).
 7. **Before a job or apartment application,** ask which bureau or screener they use and [lift only that freeze](https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts). If a report gets you turned down, get your free copy and dispute errors in writing.
-8. **Spot an account, inquiry, or job that isn't yours?** Report it at [IdentityTheft.gov](https://www.identitytheft.gov/), which builds your recovery plan and the letters to send.
+8. **Confirmed an account, inquiry, or job isn't yours?** Report it at [IdentityTheft.gov](https://www.identitytheft.gov/), which builds your recovery plan and the letters to send.
 
 Keep every freeze PIN and confirmation in one place. You'll need them each time you apply.
